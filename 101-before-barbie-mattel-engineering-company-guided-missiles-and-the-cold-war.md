@@ -22,7 +22,7 @@ This isn't Mattel's first Vietnam-era comparison. Todd Hayes, who created an ove
 ![Years prior to Mattel Engineering Company, author Robin Gerber confirmed the 1951 contract. Three years later, the first page of MEC's articles of incorporation. They built a 10,000 sq ft warehouse in 1955. (Source: [Los Angeles Mirror](https://www.newspapers.com/image/693432721/), California Secretary of State, CPRA in 2025)](images/101-02.jpeg)
 ![MEC articles](images/101-03.jpeg)
 
-While the Vietnam production rumors are myths-no evidence exists-its 1950s weapons subsidiary of Mattel Inc. is not, and remains less examined by business historians.
+While the Vietnam production rumors are myths-no evidence exists-its 1950s weapons subsidiary of Mattel Inc. is not, and remains unexamined by business historians.
 
 Clues found deep in the archives of *The Los Angeles Mirror and Vanguard* hint that its corporation built a defense industry group, Mattel Engineering Company. The outfit contained men poached from the aerospace industry, whom Ms. Hitt mentioned Mattel was surrounded by.
 
@@ -96,7 +96,7 @@ Today, Ms. Ryan has finalized her journey of writing Jack's book. Partnering wit
 
 ---
 
-## What Happened to Mattel Engineering Company
+## What Happened to Mattel Engineering Company?
 
 **MANY AUTHORS HAVE** reasoned with the dark side of Mattel. In fact, the premier Barbie investigator himself, Jerry Oppenheimer, reflected on the vast conspiracies written in *Toy Monster*. After he was rebuffed by Mattel in 2006, he wrote, "I began to wonder why. What, if anything, were they hiding?"⁵
 
