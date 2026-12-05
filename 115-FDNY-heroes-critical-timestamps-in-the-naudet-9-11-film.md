@@ -41,11 +41,11 @@ Quotes with page numbers are from *Ordinary Heroes* by FDNY Chief Joseph Pfeifer
 
 ![[10:45](https://www.youtube.com/watch?v=ZHPzeXXwkZM&t=645s) "Chief, can I come with you?" At this moment, Jules Naudet trusted Pfeifer with his life. At the entrance were victims of fuel burns that traveled down the elevator shafts. Chief Pfeifer wrote, "Some of their clothing was still on fire . . . 'I'll put them out,' [said] FF Jamal Braithwaite." p. 18.](images/115-11.jpeg)
 
-![[11:28](https://www.youtube.com/watch?v=ZHPzeXXwkZM&t=682s) Lloyd Thomas, Port Authority fire safety director, approaches Chief Pfeifer as he enters North Tower. Chief Pfeifer wrote, "[Lloyd said] The plane hit the top of the building. Looks like fires are somewhere above the 78th floor." p. 19.](images/115-12.jpeg)
+![[11:28](https://www.youtube.com/watch?v=ZHPzeXXwkZM&t=682s) George Tabeek Jr., Deputy Security Chief, [approaches](https://www.reddit.com/r/911archive/comments/1wxzeem/panynj_official_who_greeted_pfeiffer/) Chief Pfeifer as he enters North Tower. Chief Pfeifer wrote, "[George said] The plane hit the top of the building. Looks like fires are somewhere above the 78th floor." p. 19.](images/115-12.jpeg)
 
 ![[12:23](https://www.youtube.com/watch?v=ZHPzeXXwkZM&t=743s) In this huddle, we see Capt. Dennis Tardio (Engine 7) speaking to Pfeifer. Pfeifer said, "Find me working elevators," to Capt. Tardio. p. 19. Others in the frame include FF Christopher Mozillo (Engine 55), Lt. Stephen Harrell (Ladder 10), Lt. Peter Freund (Engine 55), and Lt. Vincent Halloran (Ladder 8). Only Tardio and Pfeifer would survive.](images/115-13.jpeg)
 
-![[12:41](https://www.youtube.com/watch?v=ZHPzeXXwkZM&t=761s) "They're flying out the windows. I think they're jumping out the windows." Chief Pfeifer first encounters people falling or jumping from the tower.](images/115-14.jpeg)
+![[12:41](https://www.youtube.com/watch?v=ZHPzeXXwkZM&t=761s) Richard Rotanz, Deputy Commissioner of the NYC Office of Emergency Management, [approaches](https://www.reddit.com/r/911archive/comments/1mpn3ye/repost_who_is_the_man_with_his_hand_up_or_what/) Pfeifer. "They're flying out the windows. I think they're jumping out the windows." Chief Pfeifer first encounters people falling or jumping from the tower.](images/115-14.jpeg)
 
 ![[16:47](https://www.youtube.com/watch?v=ZHPzeXXwkZM&t=1007s) FDNY officially establishes the magnetic command board under Chief Hayden. Pfeifer wrote, "The board design dated back to World War II; it was effective." p. 22.](images/115-15.jpeg)
 
