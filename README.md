@@ -131,6 +131,7 @@ Experiences distilled through writing.
 1. [Having Killer Instinct](https://dev.to/solidi/having-killer-instinct-4fdp)
 1. [The Double Killings of Ridgewood Children in 1964](https://medium.com/@solidi/the-double-killings-of-ridgewood-children-in-1964-0f528106f4d3)
 1. [FDNY Heroes: Critical Timestamps in the Naudet 9/11 Film](https://medium.com/@solidi/fdny-heroes-critical-timestamps-in-the-naudet-9-11-film-a652eb51a9a3)
+1. [Mike McKittrick on Mattel’s Hot Wheels, Big Jim, He-Man, and More](https://medium.com/@solidi/mike-mckittrick-on-mattels-hot-wheels-big-jim-he-man-and-more-0688c96e4443)
 
 ## Major Engagements
 

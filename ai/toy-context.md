@@ -166,8 +166,8 @@ Examples: 82 Tonka, 98 Kenner origin through M.A.S.K., 101 Mattel Engineering Co
 Framed as a Q&A or reconstructed exchange. The subject's voice dominates. The narrator introduces and closes.
 Examples: 89 Bob Wallace and Marvin Glass, 100 Tom Osborne.
 
-### F. Designer interview profile (100/108 format)
-Use this variant when the essay is built from direct Q&A with a living toy designer.
+### F. Designer interview profile (100/108/116 format)
+Use this variant when the essay is built from direct Q&A with a living toy designer or engineer. Exemplars: 100 Tom Osborne, 108 Steve Wuesthoff, 116 Mike McKittrick (career-length variant: chronological spine, one question per career stage, closing rumors/lore question, patents and subject-supplied photos as evidence).
 
 1. Top matter stays canonical: banner (`## ON TOY HISTORY`), H1, H2 subtitle naming role/company, hero image.
 2. Open with the italicized interview blurb and book link, then `---`.
@@ -351,6 +351,21 @@ The **emotional center** of the UTS investigative arc is the unsolved 1968 death
 ## Learning log
 
 <!-- Append dated bullets. Newest at top. Promote recurring patterns into the body above. -->
+
+- 2026-12-07: Review of essay 116 (Mike McKittrick on Mattel's Hot Wheels, Big Jim, He-Man, and More). Third designer interview (100, 108, 116); the 100/108 skeleton holds, and 116 is the first with an **engineer** (not a concept designer) and a full-career arc. 27 images, all present; README already links the Medium post. Interview-profile patterns now at three appearances, so promoted below into Structure F by reference. New or sharpened:
+  - **Career-length interviews run on a chronological spine, with one question per career stage** (entry job -> first engineering project -> signature line -> mentors -> management -> overseas/tooling -> post-retirement -> lore). Ask a closing "rumors / lore" question; it yields hearsay the narrator must flag as hearsay (Optigan/HP, Disney buying Mattel). Keep Mike's own "this might be hearsay" in the text.
+  - **Bookend close works.** The subject's quote ("started in Hot Wheels taking inventory... finished in Hot Wheels") lands the human thesis, as 100/108 do with craft lineage.
+  - **Photo-supplied-by-subject evidence.** Most captions read `(Source: Mike McKittrick)`; patents (USPTO) back the claims (US4251949A Scorcher Chamber, US4349983A Sto & Go, US4564197A Speed Shifter 500, US4536166A Thunder Punch, US4629440A Spydor). Pair every "I engineered X" answer with a patent or photo.
+  - **Credit-sharing inside the answers** (Nick De Anda, Jack Cook, Eric Ostendorff, Martin Arriola, Earl Wolf, Otto Gabler) is strong; the narrator close is thinner than 100/108 (4 short paragraphs, no team roll-call, no bridge back to the Sto & Go essay). Add both when revising.
+  - **Defects found in the draft (remaining items to review before treating as final):**
+    - Missing italic interview blurb and book link under the hero (100/108 open with it; 116 only has the book promo at the tail). Also no AI-image disclosure/footnote block, which is fine only if no AI images were used.
+    - The Big Jim question says "specializing in Hot Wheels playsets" but the answer starts with Big Jim tooling; retitle the question.
+    - Unlabeled questions ("So, what were some of the first toys...", "Let's get into that engineering executive role...") break the `**Doug:**` pattern in places (108 has the same drift, so low priority).
+    - Caption 7 mixes two jokes; caption 8 ("Mike sleeping"), and captions of images 3-4 are bare labels. Caption 17 repeats caption 12's Thunder Punch claim, lowercase "He-man".
+    - "Sprint" is captioned 1965, but Mike was 16 in about 1966; confirm the date. The Art Spear "saved the company from bankruptcy" link points to the Jack Ryan / Ruth Handler essay, which may not support the claim; verify or retarget.
+    - The questions about retirement and current work both ask what Mike is working on now; merge.
+  - **Resolved in the included draft:** the Big Jim question's closing bold, caption 14's closing parenthesis, the "De Anda" spelling in caption 18, "an architect draftsman," caption 25's "he designed," and lowercase filename.
+  - **Placement rule for videos:** the Asia-office video sits after the book promo, as an end-of-post embed referenced mid-text ("see at end of post"). Keep the pointer and the embed together.
 
 - 2026-09-02: Deep read of essay 112 ("2001: The Tale of an American Peter Rabbit"). New form in the toy corpus, promoted into the body as **Structure G, Braided scene mosaic (artifact as witness)**. The essay pairs with 92 the way testimony pairs with reconstruction: same braided-scene method, same patents-as-evidence spine, same reconstructed dialogue drawn from the record, but 92 names its people in-scene and 112 refuses to. Items promoted: the `## ON THE VICTIMS OF HISTORY` banner, the private-citizen anonymity rule inside the imagined-dialogue protocol, two new disclosure forms, the displaced-image coda, and the dedication bracket. Items kept here for the next pass:
   - **The essay's subject is the plush, not the attack.** Christine Lee Hanson's Peter Rabbit is the through-line: tucked into a bed in the first scene, referenced through Potter's authorship in the third, accessioned into the 9/11 Memorial & Museum in the reveal, and answered by a dead rabbit in the coda. The event supplies the setting. The archive supplies the subject. Any future tragedy piece should be able to answer "which object is this about?" before drafting a word.
