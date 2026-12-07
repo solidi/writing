@@ -273,7 +273,7 @@ Today, a reader can find more on Mike's [website](https://www.mckittrickdesign.n
 
 ---
 
-![Video of Mike's Asia office](https://www.youtube.com/watch?v=J08tDnzJlV8)
+[Video of Mike's Asia office](https://www.youtube.com/watch?v=J08tDnzJlV8)
 
 ---
 
