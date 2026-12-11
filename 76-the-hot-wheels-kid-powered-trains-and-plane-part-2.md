@@ -209,3 +209,13 @@ Today, Mattel lists its past and present [brand portfolios](https://corporate.ma
 ![Recently, a YouTuber gave these trains a proper look. However, I can't entirely agree that Mattel was under the influence... of railfanning. Okay, they were.](https://www.youtube.com/watch?v=yHYCjWOnVXc)
 
 ![The Frieght Yard](images/76-23.jpeg)
+
+---
+
+## Social Post
+
+If you loved the #HotWheels #Railroad, as I did, you'll like an article. This one dives deep into the #toycraft behind a short-lived but beloved train series from #Mattel.
+
+#retro #toys #trains
+
+https://medium.com/@solidi/push-play-and-put-em-away-the-hot-wheels-kid-powered-trains-and-planes-caefc9c49042
