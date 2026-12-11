@@ -142,6 +142,11 @@ Promotion rule: once a pattern appears in the Learning log three times, promote 
 
 <!-- Append dated bullets. Newest at top. Promote recurring patterns into the body above. -->
 
+- 2026-12-11: Review of essay 117 (John Michlig interview). Routed to the toy spoke, Structure F; fourth interview (100, 108, 116, 117) and first with a historian-producer. Full findings and defect list in [toy-context.md](toy-context.md) Learning log (2026-12-11). Cross-spoke rules captured:
+  - **When an interview subject tells a one-sided dispute (lawsuit, firing, credit fight), the narrator close must supply independent sourcing** (case name, archive, date) and say whose account the rest is. 117 does this well; 116's hearsay rule is the sibling.
+  - **Disclose AI-generated images wherever a caption names the generator** (117-14 "Source: Google Gemini") with the standard disclosure/footnote block.
+  - **Proof the mechanical items again:** `##` heading missing its space, unclosed `(Source: ...` captions, hard line breaks inside bold questions, "an"/"a" and possessive slips, one dash style throughout, and filler "Anyway," openers.
+
 - 2026-12-07: Review of essay 116 (Mike McKittrick interview). Routed to the toy spoke, Structure F (designer interview profile); now the third interview after 100 and 108, so the pattern is promoted to a named exemplar trio. Full findings and defect list live in [toy-context.md](toy-context.md) Learning log (2026-12-07). Cross-spoke rules captured:
   - **Interview essays: the interviewer's question order is the structure.** For a career-length subject, use one question per career stage and end with a lore/rumors question; label hearsay as hearsay.
   - **Every interview needs a team-credit close and a bridge to the companion essay.** 116 has strong credits inside answers but a thin narrator close; check both before approving.
