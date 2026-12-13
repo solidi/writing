@@ -10,9 +10,9 @@
 
 ## In the Beginning, There Was a Father Figure in Fatigues
 
-Let's rewind to 1963: Stanley Weston conceived a poseable 12-inch soldier figure in fatigues. He pitched it to Hasbro's head of research and development, Don Levine.
+Let's rewind to 1963: [Stan Weston](https://en.wikipedia.org/wiki/Stanley_Weston_(inventor)) conceived a poseable 12-inch soldier figure in fatigues. He pitched it to Hasbro's head of research and development, Don Levine.
 
-When Hasbro's boss, Merrill Hassenfeld, said no, Don *kept* pushing. After returning from vacation, Merrill noticed Don's uncompromising vision, took the chance, and paid Stanley $100,000 for his concept.
+When Hasbro's boss, Merrill Hassenfeld, said no, Don *kept* pushing. After returning from vacation, Merrill noticed Don's uncompromising vision, took the chance, and paid Stan $100,000 for his concept.
 
 Don iterated with his team and borrowed the phrase "G.I. Joe" from a war movie. From there, Don focused on "poseability" and got *lucky*, impacting the lives of countless children like John Michlig. Don helped lay the groundwork for Hasbro's future toy success.
 
@@ -24,11 +24,11 @@ Anyway, this author learned how *critical* "action figure" was. At one point, ov
 
 But John was kind enough to share stories from his years growing up in middle America, "playing Joe." He told of the trials he faced after writing the book *G.I. Joe: The Story Behind the Legend*, published by Chronicle Books in San Francisco.
 
-While Hasbro was [apathetic](https://patchesofpride.wordpress.com/2014/03/04/famed-author-g-i-joe-historian-john-michlig-confirms-that-hasbros-interest-in-reviving-the-original-12-inch-version-has-always-been-low/) to the resurrection project, Don and John worked together to tool new action-figure molds for limited-edition figures, first conceived by John, who also ghostwrote the book.
+While Hasbro was initially [apathetic](https://patchesofpride.wordpress.com/2014/03/04/famed-author-g-i-joe-historian-john-michlig-confirms-that-hasbros-interest-in-reviving-the-original-12-inch-version-has-always-been-low/) to the resurrection project, Don and John worked together to tool new action-figure molds for limited-edition figures, first conceived by John, who also ghostwrote the book.
 
 ![G.I. Joe's original logo. (Source: Hasbro)](images/117-03.jpeg)
 
-Unsurprisingly, John got burned in the process, as the toy business has a long history of creatives challenging one another. By the time it was over, Don sued John for breach of contract. John countersued, claiming misuse of the action-figure materials. And with any underdog, Mr. Michlig had his day in federal court, reclaiming what was his.
+Unsurprisingly, John got burned in the process, as the toy business has a long history of creatives challenging one another. By the time it was over, Don sued John for breach of contract. John countersued, claiming misuse of the action-figure materials. And, as with any underdog, Mr. Michlig had his day in federal court, reclaiming what was his.
 
 What follows is this author's interview with John about that story, his obsession with King Kong, and Major Matt Mason's wild [missile-and-rocket-men](https://medium.com/@solidi/a-tragic-american-toy-story-f0c19e58534e) connections.
 
@@ -60,7 +60,7 @@ One day, our representative from the Division of Tourism's ad agency stood over 
 
 It suddenly occurred to me. I'm a *writer*!
 
-![John Michlig seen in a newspaper photo. (Source: Marie Poirier / [The Plain Dealer](https://www.newspapers.com/image/1072526021/))](images/117-05.jpeg)
+![John Michlig seen in a newspaper photo circa 1996. (Source: Marie Poirier / [The Plain Dealer](https://www.newspapers.com/image/1072526021/))](images/117-05.jpeg)
 
 After I graduated, I moved to Milwaukee and was art director for a weekly newspaper. I also wrote items as needed, and, after getting a press release announcing the launch of a new magazine called *Baby Boomer Collectibles*, I decided to use the opportunity to figure out where the heck Major Matt Mason came from.
 
@@ -72,19 +72,19 @@ For those who don't know, Toy Fair happens in New York, and everyone in "the tra
 
 ![A headline to the G.I. Joe convention event. (Source: Daily News)](images/117-06.jpeg)
 
-For example, one day, I was in the office when Neil Young came by. Yes, Mr. Young, the musician. He was into toys and experimenting with Lionel train controllers for his son, and he asked me if he could join this G.I. Joe collectors' event.
+For example, one day, I happened to be at the magazine publisher's headquarters in suburban Milwaukee when Neil Young suddenly appeared in the doorway of the room I was in. Yes, Mr. Young, the musician. He was into toys and was there to demonstrate some Lionel train controllers he developed for his sons Zeke and Ben, who both have cerebral palsy; he asked me if he could come along with me to this G.I. Joe collectors’ event.
 
 So I went to that G.I. Joe collectors' event in New York aboard the USS Intrepid after pitching it to the magazine as a way to investigate interesting toy stories. They sent me, and I was like a kid in the candy store. It was [August 1994](https://www.upi.com/Archives/1994/08/18/Auction-highlights-GI-Joe-convention/7746777182400/).
 
-At the press conference - on board this beautiful ship with Mr. Young- I noticed an older man to my right watching the event with a clear sense of pride. It was as if he were watching his child graduate. That person was Don M. Levine, the man who coined the phrase "action figure."
+At the press conference - on board this beautiful ship - I noticed an older man to my right watching the event with a clear sense of pride. It was as if he were watching his child graduate. That person was Don M. Levine, the man who coined the phrase "action figure."
 
-And so I got lucky. After the press conference, I approached Don and took a chance: "You invented G.I. Joe, didn't you?"
+And so I got lucky. After the press conference, I approached Don and took a chance: "You invented G.I. Joe, didn't you."
 
 That's where it began.
 
-The book, *G.I. Joe: The Story Behind the Legend*, was created when the publishing industry still existed-authors actually got paid an advance.
+The book, *G.I. Joe: The Story Behind the Legend*, was created when the publishing industry still existed-authors actually got paid a substantial advance on royalties, for example.
 
-While I was preparing the pitch to different publishers, I wondered how hard it would be to incorporate an actual '60s-era G.I. Joe in the promotion, if not the product. And, it went my way: [Chronicle Books](https://www.chroniclebooks.com/) loved the idea and was very interested in a visual-narrative style, so we went with them.
+While  preparing to pitch different publishers, I wondered how hard it would be to incorporate an actual ’60s-era G.I. Joe into the promotion, if not the product. And, it went my way: [Chronicle Books](https://www.chroniclebooks.com/) loved the idea and was very interested in a visual-narrative style, so we went with them.
 
 ![Left: The book that Don and John Michlig created. John and Don created limited-edition Joes of the "ugly body" type (new molding), which led to the lawsuit. Right: The follow-up coffee-table book in which John expanded the story. (Source: Chronicle Books)](images/117-07.jpeg)
 
@@ -100,23 +100,23 @@ I'll lead with this: I was saved by my interview tape recordings.
 
 A funny thing happened when I interviewed people involved in creating G.I. Joe: they almost invariably squinted a bit when I told them I was working with Don Levine. Almost everyone said, "Be careful."
 
-So a dispute arose, and a lawsuit began after the *Masterpiece Edition* of the book was published. It had to do with the molds among other things.
+So a dispute arose, and a lawsuit began after the *Masterpiece Edition* was published. It had to do with the molds among other things.
 
 During a deposition at trial, Don told my lawyer that other *authors* could write the G.I. Joe story. Don pitched a book about the creation of the G.I. Joe product to other major publishers. He did this *without telling me*.
 
 ![Don and John in the 1990s. Sadly, they had it out in federal court. (Source: John Michlig)](images/117-08.jpeg)
 
-Further in deposition, Don relayed that one publisher said, "Hey, this is Americana. Maybe we can get [Norman Mailer](https://en.wikipedia.org/wiki/Norman_Mailer) to write this?"
+Further in deposition, Don relayed that one publisher said - perhaps in jest - "Hey, this is Americana. Maybe we can get [Norman Mailer](https://en.wikipedia.org/wiki/Norman_Mailer) to write this?"
 
 Levine said, "No. I have this guy named **Michlig**."
 
-I swear it's true. Perhaps I could say I placed aside Norman Mailer, the prolific writer [laughs].
+I swear it's true. Perhaps I could say I won out over Norman Mailer, the legendary writer [laughs].
 
 [Alan G. Hassenfeld](https://medium.com/@solidi/polluted-minds-the-savage-mondo-blitzers-0dbd825af897) was running Hasbro when the *Masterpiece Edition* came out, and he was one of many persons who warned me about Mr. Levine. I owe a lot to the late Mr. Alan Hassenfeld for his support.
 
-Regardless of the trial's outcome, Don Levine and his wife attended my wedding. In the end, the payoff of G.I. Joe was good-I am proud that the Masterpiece Edition resurrected the original G.I. Joe format, even after Hasbro wasn't interested in scaling it up immediately.
+Regardless of the trial's outcome, Don Levine and his wife attended my wedding. In the end, the project was highly successful-I am proud that the Masterpiece Edition resurrected the original G.I. Joe format, even after Hasbro wasn't interested in scaling it up immediately.
 
-However, Hasbro supported the licensing when we re-created Joe and launched the Timeless Collection later.
+However, Hasbro supported the licensing when we re-created Joe and later launched the Timeless Collection.
 
 **You have my respect. You not only wrote well, but you produced toys. Why did toys come into your picture? And after that, what avenues did you explore?**
 
@@ -128,7 +128,7 @@ After Joe, King Kong is something I can't seem to get away from. I'm fascinated 
 
 *Eighth Wonder* has been pictured on [Amazon](https://www.amazon.com/Eighth-Wonder-Beast-God-Island-Amazing/dp/0786715944) for a decade-plus, and I have concept photos and a blurb about the project on my [website](https://fullyarticulated.myportfolio.com/eighth-wonder).
 
-I was inspired by [Carl E. Akeley](https://www.boone-crockett.org/bc-member-spotlight-carl-e-akeley), and I really want to see it through. The *Eighth Wonder* is the best thing I've ever written that wasn't published-mixing real documentary storytelling with a fictional event.
+I was inspired by [Carl E. Akeley](https://www.boone-crockett.org/bc-member-spotlight-carl-e-akeley), and I really want to see it through. *Eighth Wonder* is the best thing I've ever written that wasn't published-mixing real documentary storytelling with a fictional event.
 
 **King Kong is a really interesting topic. Speaking of investigative journalism, as you know, I love to talk about "Mattel." You had told me about the Major Matt Mason project you were involved in. What happened to it?**
 
@@ -170,13 +170,13 @@ I also have a few Substacks that I regularly feed with archival material. Someti
 [https://thedeadrange.substack.com/](https://thedeadrange.substack.com/) (Kaltenbrunner and his capture)
 [https://eighthwonder101.substack.com/](https://eighthwonder101.substack.com/) (The TRUE story of the Eighth Wonder of the World)
 
-I also have another Substack in the wings called "Where You At, Major Matt?" coming soon.
+I have another Substack in the wings called "Where You At, Major Matt?" coming soon.
 
 Anyway, I've been telling tales for a long time. Today, I've been writing about my past and how I got into storytelling. You can read it at length [here](https://johnmichlig.substack.com/p/when-things-got-real-part-2-wait) and [here](https://johnmichlig.substack.com/p/when-things-got-real-part-3-interviews).
 
 **I've been reading; you get deep into some really interesting topics. Let me pivot back to Joe before we depart. What's your most treasured and beloved G.I. Joe toy?**
 
-I have to get my six-wheeled all-terrain vehicle out of the attic, the Adventure Team ATV - the Secret of the Mummy's Tomb edition.
+I have my six-wheeled all-terrain vehicle right next to me, the Adventure Team ATV - the Secret of the Mummy's Tomb edition.
 
 This is the toy I brought along into the "North Woods," as I mentioned in the beginning. Lots of great memories.
 
