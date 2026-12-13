@@ -234,4 +234,4 @@ Mr. Michlig also shares stories from his childhood in Wisconsin and his obsessio
 
 #interview #gijoe #hasbro #retro #history #majormattmason #collectibles
 
-Link TBD
+https://medium.com/@solidi/john-michlig-on-g-i-joe-don-levine-king-kong-and-major-matt-mason-9247ef552cf5
