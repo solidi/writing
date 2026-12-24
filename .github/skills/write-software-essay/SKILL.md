@@ -39,7 +39,7 @@ Use the file conventions of the corpus:
 ## 4. Edit passes (in this order)
 
 1. Active-voice flip. Every short sentence has its own verb.
-2. Banned words and phrasings from `writing-editing.md`. Respect per-paragraph caps (`that`, `was`, `this`, `had`, `would`, `can`). Quoted text and deliberate italic winks are exempt; flag them rather than hiding them.
+2. Banned words and phrasings from `writing-editing.md`. Respect per-paragraph caps (`that`, `was`, `this`, `had`, `would`, `can`). Leave quoted text unchanged, but include it in paragraph counts and edit surrounding narration to meet the caps. Deliberate italic winks are exempt; flag them rather than hiding them.
 3. "And", "or", "of", "can", "-ly" filters. Escher-sentence and tautology scan.
 4. Replace vague nouns with proper nouns, and adjectives with numerals, where recoverable.
 5. Screenreader read-through.
