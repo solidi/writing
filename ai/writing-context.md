@@ -142,6 +142,12 @@ Promotion rule: once a pattern appears in the Learning log three times, promote 
 
 <!-- Append dated bullets. Newest at top. Promote recurring patterns into the body above. -->
 
+- 2026-12-23: Pattern study of essay 118 ("When the Software Engineers Exit the Team"), a first-person-agent rewrite of essay 43. Software spoke; full notes in [software-context.md](software-context.md). Cross-spoke rules captured:
+  - **A sequel to your own essay keeps the skeleton and flips the narrator.** 118 holds 43's sections, beats, and callbacks, and changes only who speaks. Each 43 line gets a mirrored line (note, loss cycle, "the books I read" → "the training data"). Portable to any spoke: re-tell a published piece from the artifact's, the machine's, or the other party's seat.
+  - **A derived essay credits its source in a closing italic line.** 118 adds `*Based on the original 2021 essay, [title](url)*, with over 100k views.` between rules, above the Social Post. Same family as the 112 `*Based on true stories.*` bracket. Keep the source URL identical to the body link; 118 uses the same `better-programming` Medium URL in both places.
+  - **Edit signatures to front-load.** The author's pass swapped abstract nouns for concrete numbers and verbs ("the diff" → "the 30,000-line diff", "four seconds" → "seconds", "landmine" → "problem"), added one comic turn per section, and kept the banned word `would` only inside an italicized wink (`I *would* reply with a thumbs-up if I had one`). Italic emphasis is the author's sanctioned exception to the per-paragraph cap.
+  - **Section headers get re-themed for the new narrator** ("Self Reflections" → "Electronic Reflections", "The Continual Graceful Exit" → "The Continual AI Graceful Exit"). Rename headers on a flipped-narrator essay; do not inherit them.
+
 - 2026-12-11: Review of essay 117 (John Michlig interview). Routed to the toy spoke, Structure F; fourth interview (100, 108, 116, 117) and first with a historian-producer. Full findings and defect list in [toy-context.md](toy-context.md) Learning log (2026-12-11). Cross-spoke rules captured:
   - **When an interview subject tells a one-sided dispute (lawsuit, firing, credit fight), the narrator close must supply independent sourcing** (case name, archive, date) and say whose account the rest is. 117 does this well; 116's hearsay rule is the sibling.
   - **Disclose AI-generated images wherever a caption names the generator** (117-14 "Source: Google Gemini") with the standard disclosure/footnote block.

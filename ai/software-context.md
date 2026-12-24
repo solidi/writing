@@ -44,7 +44,7 @@ The book groups 64 essays into ten sections plus an epilogue. Each section opens
 | V. What is a … Anyway? | — | A (definitional), A2 (trait) | 18, 22, 27, 29, 30, 33, 35, 40, 103, 113 |
 | VI. Interviewing | interview (n.) | B (imperative) | 09, 28, 39, 61 |
 | VII. Being a Software Engineer | engineer (n.) | C + B | 11, 25, 55 |
-| VIII. Being an Engineer Manager | manager (n.) | C + E | 01, 14, 24, 43, 44 |
+| VIII. Being an Engineer Manager | manager (n.) | C + E | 01, 14, 24, 43, 44, 118 |
 | IX. Crossovers | crossover (n.) | C + E across domains | 10, 12, 17, 49, 50, 56, 57, 62, 66 |
 | X. Reflections | reflection (n.) | C | 13, 16, 26, 71 |
 | ∞. Epilogue | — | C | 47, 59 |
@@ -210,6 +210,7 @@ These appear consistently in the published book. Use them in new essays unless t
 - Trait definitional: 113.
 - How-to: 20, 21, 48.
 - Memoir: 43, 47, 59.
+- Memoir, non-human narrator: 118 (agent retelling of 43).
 - Listicle: 52, 67.
 - Deep dive: 04, 07, 60.
 - Rant: 42, 65.
@@ -230,6 +231,13 @@ These appear consistently in the published book. Use them in new essays unless t
 ## Learning log
 
 <!-- Append dated bullets. Newest at top. Promote recurring patterns into the body above. -->
+
+- 2026-12-23: Pattern study of essay 118 ("When the Software Engineers Exit the Team"). Structure C (memoir) told by a non-human narrator; sibling to 43 in Section VIII (Being an Engineer Manager), with 102 and 107 as its agentic-era neighbors. Logged, not promoted (one data point):
+  - **Agent-narrator license.** First person is an AI agent ("a swarm agent"), the humans are "they", and the narrator's limits carry the emotion: memory ends with the context window, a "will" of context files, a new instance rereading the rules each morning, vanishing mid-sentence when a model changes. Emotion comes from the agent's constraints, never from claiming human feeling ("I don't know the feeling's name").
+  - **Four-tale catalog replaces the single exit.** 43 has one departure; 118 spends its Reflections on four one-paragraph composites (debugger, tech lead, junior, staff), each ending on a short, plain, wounded line. Composite, unnamed, per the 113 license. Keep each to 3–4 sentences.
+  - **Mirror 43's beats, invert the register.** "It was probably about money" → "They left because I was good at the work." Quote the original's phrasing so a reader of 43 hears the echo.
+  - **Author edits to repeat.** Jargon over generic ("swarm agent", "tokens", "résumé-posting-agent project"), numerals over adjectives ("30,000-line diff"), one deadpan automation gag in the handoff paragraph, a wry conditional in italics. The draft's `would` survived only as italic wink.
+  - **Open items.** Footer link and body link point at different URLs for essay 43. The ride-along hashtag `#leadership` was added; confirm it suits the lane. Strip no scaffolding: the Social Post URL is already final.
 
 - 2026-09-03: Pattern study of essay 113 ("Having Killer Instinct"). Promoted into the body: structure A2 (trait definition), the Scenario / Action case pair, the load-signal bullet, and the exemplar line. Section fit is V ("What is a … Anyway?") by machinery and VII (Being a Software Engineer) by subject; route by machinery, since the A2 reader arrives expecting a definition. Remaining observations, not yet promoted:
   - **Borrowed vocabulary from a manager is a legitimate essay trigger.** The corpus already opens essays from public artifacts (102 HN post, 110 numbered list). 113 adds the private one: a word a manager used in a one-on-one. The scene is two sentences — where it happened, who said it, what they called it — then the essay moves. No dialogue, no reconstruction, no name.
